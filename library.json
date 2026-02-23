@@ -54,5 +54,259 @@
     "soft_mallets_f4_v2_rr1": "soft-mallets/Vibes_soft_F4_v2_rr1_Main.wav",
     "soft_mallets_g3_v1_rr1": "soft-mallets/Vibes_soft_G3_v1_rr1_Main.wav",
     "soft_mallets_g3_v2_rr1": "soft-mallets/Vibes_soft_G3_v2_rr1_Main.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "F2",
+      "sample": "soft_mallets_f2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F2",
+      "sample": "hard_mallets_f2_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F2",
+      "sample": "soft_mallets_f2_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F2",
+      "sample": "hard_mallets_f2_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A2",
+      "sample": "soft_mallets_a2_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A2",
+      "sample": "hard_mallets_a2_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A2",
+      "sample": "soft_mallets_a2_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A2",
+      "sample": "hard_mallets_a2_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "hard_mallets_c3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C3",
+      "sample": "soft_mallets_c3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C3",
+      "sample": "hard_mallets_c3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "E3",
+      "sample": "hard_mallets_e3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "E3",
+      "sample": "soft_mallets_e3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "E3",
+      "sample": "hard_mallets_e3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "soft_mallets_g3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "G3",
+      "sample": "hard_mallets_g3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "G3",
+      "sample": "soft_mallets_g3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "G3",
+      "sample": "hard_mallets_g3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "B3",
+      "sample": "soft_mallets_b3_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "B3",
+      "sample": "hard_mallets_b3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "B3",
+      "sample": "soft_mallets_b3_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "B3",
+      "sample": "hard_mallets_b3_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "D4",
+      "sample": "soft_mallets_d4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "D4",
+      "sample": "hard_mallets_d4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D4",
+      "sample": "soft_mallets_d4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "D4",
+      "sample": "hard_mallets_d4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "F4",
+      "sample": "soft_mallets_f4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "F4",
+      "sample": "hard_mallets_f4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F4",
+      "sample": "soft_mallets_f4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "F4",
+      "sample": "hard_mallets_f4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "A4",
+      "sample": "soft_mallets_a4_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "A4",
+      "sample": "hard_mallets_a4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A4",
+      "sample": "soft_mallets_a4_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "A4",
+      "sample": "hard_mallets_a4_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "soft_mallets_c5_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "C5",
+      "sample": "hard_mallets_c5_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C5",
+      "sample": "soft_mallets_c5_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "C5",
+      "sample": "hard_mallets_c5_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    },
+    {
+      "note": "E5",
+      "sample": "soft_mallets_e5_v1_rr1",
+      "loVel": 0,
+      "hiVel": 42
+    },
+    {
+      "note": "E5",
+      "sample": "hard_mallets_e5_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "E5",
+      "sample": "soft_mallets_e5_v2_rr1",
+      "loVel": 43,
+      "hiVel": 84
+    },
+    {
+      "note": "E5",
+      "sample": "hard_mallets_e5_v3_rr1",
+      "loVel": 85,
+      "hiVel": 127
+    }
+  ]
 }
